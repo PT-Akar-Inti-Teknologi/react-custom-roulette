@@ -40,8 +40,8 @@ module.exports = {
     react: {
       commonjs: 'react',
       commonjs2: 'react',
-      amd: 'React',
-      root: 'React',
+      amd: 'react',
+      root: 'react',
     },
     'react-dom': {
       commonjs: 'react-dom',
